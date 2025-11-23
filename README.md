@@ -14,3 +14,43 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+**Live on vercel**
+https://tinyurl-frontend-navy.vercel.app/
+
+Features
+
+Create short URLs
+
+Optional custom code
+
+View all links in a clean dashboard
+
+View stats for each link
+
+Apple-inspired clean white UI
+
+Fully responsive and fast
+
+Integrated with backend API
+
+**Tech Stack**
+
+React (Vite)
+
+Tailwind CSS
+
+React Router DOM
+
+Axios
+
+Vercel Deployment
+
+**Create .env:**
+
+VITE_API_URL=https://tinyurl-ekdp.onrender.com
+
+**Run Locally**
+
+npm install
+npm run dev
